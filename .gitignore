@@ -1,0 +1,24 @@
+.env
+.env.*
+!.env.example
+.orquestador/
+.vercel
+node_modules/
+.next/
+dist/
+coverage/
+*.log
+
+# Archivos de aislamiento del runtime local (srt)
+.bash_profile
+.bashrc
+.claude/
+.gitconfig
+.gitmodules
+.idea
+.mcp.json
+.profile
+.ripgreprc
+.vscode
+.zprofile
+.zshrc

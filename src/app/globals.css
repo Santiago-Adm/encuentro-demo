@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Tipografía oficial (DOC-3-UI-UX §3.2) */
+  --font-montserrat: "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-lora: "Lora", Georgia, "Times New Roman", serif;
+
+  /* Paleta oficial del afiche (DOC-3-UI-UX §3.2) */
+  --color-azul-noche: #0F1A3D;
+  --color-azul-cobalto: #2B3FA6;
+  --color-amarillo: #F5C518;
+  --color-celeste: #8FC8F0;
+  --color-crema: #FBF6EE;
+
+  /* Estados del sistema */
+  --color-exito: #15803D;
+  --color-exito-oscuro: #4ADE80;
+  --color-error: #B91C1C;
+  --color-error-oscuro: #F87171;
+  --color-advertencia: #D97706;
+  --color-neutro: #475569;
+}
+
+@layer base {
+  html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-crema);
+    color: var(--color-azul-noche);
+    font-family: var(--font-lora), Georgia, serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+    min-width: 360px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-montserrat), system-ui, sans-serif;
+    letter-spacing: -0.01em;
+  }
+
+  /* Accesibilidad: foco visible para navegación por teclado (RNF06) */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 3px solid var(--color-amarillo);
+    outline-offset: 2px;
+  }
+}
+
+.golden-thread {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--color-amarillo) 20%,
+    var(--color-amarillo) 80%,
+    transparent 100%
+  );
+}
